@@ -1,5 +1,5 @@
 ----
-## Merge_csv
+## Información:
 Script para fusionar csv's que tengan la misma estructura.
 
 * Utiliza inputs para poder indicar la ruta donde se encuentran los csvs para fusionar y una ruta de destino para el csv fusionado.
